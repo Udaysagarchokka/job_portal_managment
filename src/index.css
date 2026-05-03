@@ -1,9 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap');
 @import "tailwindcss";
 
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-serif: "Playfair Display", serif;
+  --font-display: "Outfit", sans-serif;
   
   /* Slate-based color palette refinement */
   --color-slate-50: #f8fafc;
@@ -25,8 +25,8 @@
     @apply bg-slate-50 text-slate-800 antialiased font-sans;
   }
   
-  h1, h2, h3, h4, .font-formal {
-    @apply font-serif;
+  h1, h2, h3, h4, .font-display {
+    @apply font-display tracking-tight;
   }
 }
 
